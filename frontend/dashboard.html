@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Dashboard | Credit Card Fraud</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body data-page="dashboard">
+  <header class="topbar">
+    <div class="brand">Credit Card Fraud Dashboard</div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="btn" href="upload.html">Upload Data</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="grid kpi">
+      <div class="card">
+        <div class="card-title">Total Transactions</div>
+        <div class="card-value" id="totalTransactions">0</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Fraud Cases</div>
+        <div class="card-value" id="fraudCases">0</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Genuine Cases</div>
+        <div class="card-value" id="genuineCases">0</div>
+      </div>
+    </section>
+
+    <section class="grid charts">
+      <div class="card">
+        <div class="card-title">Fraud vs Genuine (Pie)</div>
+        <canvas id="fraudPieChart" height="200"></canvas>
+      </div>
+      <div class="card">
+        <div class="card-title">Fraud & Genuine Over Time (Line)</div>
+        <canvas id="fraudLineChart" height="200"></canvas>
+      </div>
+      <div class="card">
+        <div class="card-title">Total Transactions per Day (Bar)</div>
+        <canvas id="fraudBarChart" height="200"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

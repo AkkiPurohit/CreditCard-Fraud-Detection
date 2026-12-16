@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Upload | Credit Card Fraud</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="upload">
+  <header class="topbar">
+    <div class="brand">Upload Data</div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <div class="card p">
+      <h3>Upload your <code>creditcard.csv</code></h3>
+      <form id="uploadForm">
+        <input type="file" id="fileInput" name="file" accept=".csv" required />
+        <button class="btn primary" type="submit">Analyze</button>
+      </form>
+      <p id="status" class="muted mt"></p>
+      <p class="tiny muted">Tip: Keep backend running on <code>http://127.0.0.1:8000</code></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
